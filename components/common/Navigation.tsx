@@ -28,9 +28,9 @@ export function Navigation() {
 
           <div className="hidden md:flex items-center space-x-8">
             {navLinks.map(link => (
-              <a key={link.name} href={link.href} className="text-gray-100 hover:text-white transition-colors duration-200 text-m  font-medium">
+              <Link key={link.name} href={link.href} className="text-gray-100 hover:text-white transition-colors duration-200 text-m  font-medium">
                 {link.name}
-              </a>
+              </Link>
             ))}
           </div>
 
@@ -45,9 +45,9 @@ export function Navigation() {
           <div className="md:hidden py-4 border-t border-white/40">
             <div className="flex flex-col space-y-4">
               {navLinks.map(link => (
-                <a key={link.name} href={link.href} className="text-gray-100 hover:text-white transition-colors duration-200 text-sm font-medium" onClick={() => setIsOpen(false)}>
+                <Link key={link.name} href={link.href} className="text-gray-100 hover:text-white transition-colors duration-200 text-sm font-medium" onClick={() => setIsOpen(false)}>
                   {link.name}
-                </a>
+                </Link>
               ))}
             </div>
           </div>
