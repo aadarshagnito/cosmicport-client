@@ -23,7 +23,7 @@ export default function Hero({
     minHeight = 'min-h-[280px]',
 }: Props) {
     return (
-        <section className="relative py-2 overflow-hidden RocketShowcase">
+        <section className="relative overflow-hidden RocketShowcase">
             <div
                 className="absolute inset-0 pointer-events-none"
                 style={{
@@ -38,7 +38,7 @@ export default function Hero({
 
             <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
 
-                <div className="grid grid-cols-1 lg:grid-cols-2 mt-30 gap-10 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-2 mt-20 gap-10 items-center">
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -86,14 +86,14 @@ export default function Hero({
                         }}
                         aria-label="Toggle vehicle detail view"
                     >
-                        <div className="relative w-full h-full flex items-center justify-center p-6">
+                        <div className="relative w-full h-full flex items-center justify-center px-6 pt-6">
                             <div className="absolute inset-0 bg-gradient-to-t from-black to-black/30 pointer-events-none" />
                             <div className="relative z-10 flex items-center justify-center w-full h-full">
                                 <img
                                     src={primaryImage}
                                     alt={`${title} primary`}
                                     loading="lazy"
-                                    className={`max-h-[500px] max-w-full object-contain transition-opacity duration-400 ease-out `}
+                                    className={`max-h-[100%] max-w-full object-contain transition-opacity duration-400 ease-out `}
                                 />
                             </div>
                         </div>

@@ -166,7 +166,7 @@ export function Hero() {
         {/* VIDEO BACKGROUND */}
         {isPlaying && (
           <video
-            src="/videos/bg-video.mp4"
+            src="/videos/HomepageVideo.mp4"
             autoPlay
             loop
             muted

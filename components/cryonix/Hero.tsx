@@ -11,7 +11,7 @@ type Props = {
 }
 
 export default function CryonixSection({
-    primaryImage = '/images/image10.png',
+    primaryImage = '/cryonix.png',
     title = 'Cryonix',
     features = [
         'Thrust: 100 kN',
@@ -58,7 +58,7 @@ export default function CryonixSection({
                                     src={primaryImage}
                                     alt={`${title} primary`}
                                     loading="lazy"
-                                    className={`max-h-[500px] mt-8 max-w-[80%] object-contain transition-opacity duration-400 ease-out $`}
+                                    className={`max-h-[460px] mt-8 max-w-[80%] object-contain transition-opacity duration-400 ease-out $`}
                                 />
                             </div>
                         </div>

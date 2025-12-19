@@ -8,7 +8,7 @@ export function Advisors() {
   const advisors = [
     {
       name: 'Mr Alaguvelu K',
-      role: 'Propulsion Systems Specialist',
+      role: 'Propulsion System Specialist',
       image: '/images/image4.png',
       linkedIn_url: '',
     },

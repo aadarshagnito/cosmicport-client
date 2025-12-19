@@ -15,27 +15,26 @@ type BlogPost = {
 const blogPosts: BlogPost[] = [
   {
     id: 1,
-    title: 'Enterpreneurship World cup 2025',
+    title: 'Forbes India Top 100',
+    image: '/ForbesIndia.png',
+    description: "Cosmicport has been selected among Forbes India’s Top 100 Startups under Season 3 of the Leap to Unicorn initiative — IDFC FIRST Bank’s flagship program created in partnership with Moneycontrol and CNBC-TV18 to support startups shaping India’s future.\n\nSeason 3 of Leap to Unicorn saw over 6,300 applications from across India, from which a curated group of 600+ startups were shortlisted for a high-impact bootcamp focused on strategic clarity, business model refinement, and investor readiness. From this cohort, 100 startups were recognized for their innovation, execution capability, and long-term scale potential.\n\nThis recognition comes shortly after Cosmicport’s selection as a Top 24 global finalist at the Entrepreneurship World Cup, marking back-to-back validation of its work in building reusable methalox cryogenic propulsion systems from India for global space applications."
+  },
+  {
+    id: 2,
+    title: 'Enterpreneurship World Cup 2025',
     image: '/EWC (1).jpg',
     description: "Cosmicport was selected among the Top 24 global finalists at the EntrepreneurshipWorld Cup 2025 in Riyadh, with Founder & CEO Liwaans Amuthan pitching thecompany’s vision for reusable methalox propulsion on a global stage. The teamshowcased how engines built in South India can make access to orbit cleaner,more affordable, and truly sustainable. The EWC platform also opened doors tonew relationships across Saudi Arabia’s fast‑growing startup ecosystem,reinforcing Cosmicport’s global ambition while staying rooted in Thoothukudi."
   },
-
   {
-    id: 2,
-    title: 'Successful Torch Integration',
+    id: 3,
+    title: 'Successful Torch Ignition',
     image: '/torch-integration.jpg',
     description: `Cosmicport has successfully validated its cryogenic torch ignitor, a key subsystem for reliable ignition in
-    methane–oxygen rocket engines. Completed during Diwali, this milestone marks an important step toward
+    methane–oxygen rocket engines. Fired on Diwali 2024, this milestone marks an important step toward
     upcoming methalox engine hot-fire tests. The ignitor enables stable, repeatable engine starts under
     extreme conditions, advancing Cosmicport’s progress toward demonstrating India’s first methalox
     propulsion system from its test site in Thoothukudi.`
-  },
-  {
-    id: 3,
-    title: ' Partnership with Vaanam Space',
-    image: '/IMG_5028-min-1536x1025.jpg',
-    description: "Cosmicport has partnered with Vaanam Space to enhance commercial outreach and strengthen its presence in the global space-tech ecosystem.Through this collaboration, Vaanam Space supports Cosmicport in building strategic industry connections, exploring global markets, and creating pathways for future partnerships. The effort complements Cosmicport’s technical milestones — including India’s first cryogenic Methalox engine test — with a strong platform for long-term growth.This partnership reflects Cosmicport’s commitment to combining engineering excellence with collaborative networks to shape the future of launch and orbital logistics from India."
-  },
+  }
 ]
 
 export function BlogSection() {
